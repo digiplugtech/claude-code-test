@@ -2,3 +2,6 @@ fastapi
 uvicorn[standard]
 pytest
 playwright
+alpaca-py
+sqlalchemy
+httpx
